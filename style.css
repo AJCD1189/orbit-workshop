@@ -1,0 +1,213 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{color:rgb(0, 0, 0);
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: 'Roboto', sans-serif;}.container {
+  overflow-wrap: break-word; /* Recommended for general use */
+  /* Or use word-break: break-all; which forces breaks even if it results in a large gap */
+}
+
+nav{
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    background-color: lightgray;
+    border-radius: 80px;}
+    
+    header{
+        background-color: rgb(116, 186, 203);
+        height: calc(100vh-70px);
+        padding: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-top-right-radius: 80px;
+        border-top-left-radius: 80px;
+    }
+    h1{
+        font-size: 72px;
+        font-weight: ;
+        color: lightgoldenrodyellow;
+        text-align: center;
+}
+.subheader{
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    
+}
+button{
+    background-color: lightgray;
+    border: none;
+    border-radius: 60px;
+    padding: 8px 16px;
+    font-size: 18px;
+    cursor: pointer;}
+    button:hover{ background-color: darkgray;
+    }
+
+a{
+    color:gray
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.logo{
+    width: 300px;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+li{
+    list-style: none;
+    padding-left: 16px;
+}
+
+
+#home{
+    background-color: rgb(179, 223, 234);
+    height: calc(100vh-70px);
+    padding: 36px 0;
+    display: flex;;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.row{
+    width: 100%;
+    display: flex;
+    max-width: 1300px;
+    align-items: center;
+    justify-content: center;
+    
+}
+h2{
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.section__description{
+    display: flex;
+    justify-content: center;
+align-items: center;
+    padding: 0 16px;
+}
+.home__img--wrapper{
+    margin-left: 80px;
+    align-items: center;
+    width: 80%;
+    padding: 0 16px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+img{
+    width: 60%;
+    border-radius: 80px;
+}
+
+#about {
+    
+    background-color: rgb(220, 220, 220);
+    height: calc(100vh-70px);
+    padding: 48px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.about__img--wrapper {
+    display: flex;
+    width: 300%;
+    height: 200%;;
+}
+h2{
+    margin-right: 20px;
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-align: center;
+}
+#about2{
+    background-color: rgb(220, 220, 220);
+    height: calc(100vh-70px);
+    padding: 48px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;}
+    
+    .about2__text--wrapper{
+        display: flex;
+        width: 1000px;
+        height: 300%;
+        padding: 0px 16px;
+        max-width: 300px;
+    }
+    
+
+#contact{
+    background-color: rgb(220, 220, 220);
+    height: calc(100vh-70px);
+    padding: 48px 0 20px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;}
+    input{
+        width: 300px;
+        padding: 8px 16px;
+        border-radius: 60px;
+        border: none;
+        margin-bottom: 16px;
+    }
+    textarea{
+        width: 300px;
+        height: 100px;
+        padding: 8px 16px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        margin-bottom: 16px;
+    }
+    .contact__img--wrapper{
+        display: flex;
+        width: 200px;
+        height: 80%;
+        padding: 0px 16px;
+        align-items: start;
+    }
+ #footer{
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+text-align: center;
+    padding: 16px;
+    border-radius: 60px;
+    font-size: 12px;
+}
+h3{
+    font-size: 30px;
+    color: orange;
+    padding: 0px 16px;
+    margin-bottom: 16px;}
+.footer__link {
+    padding: 0px 16px;
+}
+.footer__links {
+    font-size: 16px;
+    margin-bottom: 18px;
+    border-radius: 60px;
+}
